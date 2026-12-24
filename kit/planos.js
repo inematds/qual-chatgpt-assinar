@@ -39,7 +39,9 @@ const tabelaDePlanos = {
       },
       "agente": "ausente",
       "arquivos": {
-        "tipo": "variavel"
+        "tipo": "variavel",
+        "maximo": 80,
+        "janelaHoras": 3
       }
     },
     {
@@ -53,7 +55,9 @@ const tabelaDePlanos = {
       },
       "agente": "variavel",
       "arquivos": {
-        "tipo": "variavel"
+        "tipo": "variavel",
+        "maximo": 80,
+        "janelaHoras": 3
       }
     },
     {
@@ -67,7 +71,9 @@ const tabelaDePlanos = {
       },
       "agente": "variavel",
       "arquivos": {
-        "tipo": "variavel"
+        "tipo": "variavel",
+        "maximo": 80,
+        "janelaHoras": 3
       }
     },
     {
@@ -81,7 +87,9 @@ const tabelaDePlanos = {
       },
       "agente": "variavel",
       "arquivos": {
-        "tipo": "variavel"
+        "tipo": "variavel",
+        "maximo": 80,
+        "janelaHoras": 3
       }
     },
     {
@@ -95,7 +103,9 @@ const tabelaDePlanos = {
       },
       "agente": "variavel",
       "arquivos": {
-        "tipo": "variavel"
+        "tipo": "variavel",
+        "maximo": 80,
+        "janelaHoras": 3
       }
     }
   ]

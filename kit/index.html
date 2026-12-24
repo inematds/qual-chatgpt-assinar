@@ -37,7 +37,7 @@
 </head>
 <body>
 <main>
-  <a href="../guia/">Voltar ao guia</a>
+  <a href="../guia/index.html">Voltar ao guia</a>
   <h1>Qual ChatGPT assinar?</h1>
   <p>Use o método Plano pelo Uso. Conte o que você fez nos últimos 30 dias. O resultado começa pelas opções mais baratas e mostra o que depende da cota da sua conta.</p>
   <p id="data" class="ajuda"></p>
@@ -46,7 +46,7 @@
     <div class="campos">
       <label>Mensagens de texto comuns
         <input name="mensagens" type="number" value="0" min="0" step="1" required aria-describedby="ajuda-texto">
-        <small id="ajuda-texto">Conte conversas comuns no modo Instant. Para raciocínio avançado, confira a cota na conta.</small>
+        <small id="ajuda-texto">Conte as mensagens que você enviou no modo de resposta rápida, chamado Instant. Para raciocínio avançado, confira a cota na conta.</small>
       </label>
       <label>Imagens geradas
         <input name="imagens" type="number" value="0" min="0" step="1" required>
@@ -65,10 +65,11 @@
     </div>
     <details>
       <summary>Informar meus picos de uso (opcional)</summary>
-      <p>Conte o maior uso em uma janela de 24 horas. O total do mês pode esconder um dia particularmente cheio.</p>
+      <p>Conte o maior uso em uma janela de 24 horas. O total do mês pode esconder um dia particularmente cheio. Para arquivos, também pode informar o maior pico em 3 horas.</p>
       <div class="campos">
         <label>Maior uso de voz em 24 h (minutos)<input name="picoVoz" type="number" min="0" step="1"></label>
         <label>Maior número de arquivos em 24 h<input name="picoArquivos" type="number" min="0" step="1"></label>
+        <label>Maior número de arquivos em 3 h<input name="picoArquivos3h" type="number" min="0" step="1"></label>
       </div>
     </details>
     <div class="botoes">
@@ -80,7 +81,7 @@
   <section id="resultado" aria-labelledby="titulo-resultado" hidden>
     <h2 id="titulo-resultado" tabindex="-1">Resultado</h2>
     <p id="conclusao"></p>
-    <p class="ajuda">Os tetos publicados podem mudar e a OpenAI pode reduzir a taxa de envio de arquivos em horários de pico. Tamanho e armazenamento dos arquivos também têm limites próprios.</p>
+    <p class="ajuda">O limite geral de arquivos é de até 80 envios em 3 horas, com um teto próprio de 3 por dia no Free. A OpenAI pode reduzir a taxa de envio em horários de pico. Tamanho e armazenamento dos arquivos também têm limites próprios.</p>
     <div id="planos"></div>
   </section>
   <section aria-labelledby="alternativas">

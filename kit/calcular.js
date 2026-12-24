@@ -1,13 +1,17 @@
 'use strict';
 
 const campos = ['mensagens', 'imagens', 'voz', 'agente', 'arquivos'];
-const picos = { voz: 'picoVoz', arquivos: 'picoArquivos' };
+const picos = {
+  picoVoz: { campo: 'voz', periodos: 30 },
+  picoArquivos: { campo: 'arquivos', periodos: 30 },
+  picoArquivos3h: { campo: 'arquivos', periodos: 240 }
+};
 
 function lerUso(dados) {
   const uso = {};
-  for (const campo of [...campos, ...Object.values(picos)]) {
+  for (const campo of [...campos, ...Object.keys(picos)]) {
     const valor = dados[campo];
-    if (Object.values(picos).includes(campo) && (valor === '' || valor == null)) {
+    if (campo in picos && (valor === '' || valor == null)) {
       uso[campo] = null;
       continue;
     }
@@ -17,21 +21,34 @@ function lerUso(dados) {
     uso[campo] = Number(valor);
     if (!Number.isSafeInteger(uso[campo]) || uso[campo] < 0) throw new Error(campo);
   }
-  for (const [total, pico] of Object.entries(picos)) {
-    if (uso[pico] != null && (uso[pico] > uso[total] || uso[pico] < Math.ceil(uso[total] / 30))) {
+  for (const [pico, { campo, periodos }] of Object.entries(picos)) {
+    if (uso[pico] != null && (uso[pico] > uso[campo] || uso[pico] < Math.ceil(uso[campo] / periodos))) {
       throw new Error(pico);
     }
+  }
+  if (uso.picoArquivos3h != null && uso.picoArquivos != null &&
+    (uso.picoArquivos3h > uso.picoArquivos || uso.picoArquivos3h < Math.ceil(uso.picoArquivos / 8))) {
+    throw new Error('picoArquivos3h');
   }
   return uso;
 }
 
-function avaliarCota(cota, quantidade, pico) {
+function avaliarCota(cota, campo, uso) {
   if (cota === 'ausente') return 'ausente';
-  if (cota === 'variavel' || cota.tipo === 'variavel') return 'variavel';
-  if (quantidade <= cota.maximo) return 'dentro';
-  if (Math.ceil(quantidade / 30) > cota.maximo) return 'excede';
-  if (pico == null) return 'pico';
-  return pico > cota.maximo ? 'excede' : 'dentro';
+  if (cota === 'variavel' || cota.maximo == null) return 'variavel';
+
+  const quantidade = uso[campo];
+  const dias = 30;
+  const janelasPorDia = 24 / cota.janelaHoras;
+  const picoDia = campo === 'voz' ? uso.picoVoz : uso.picoArquivos;
+  const picoJanela = cota.janelaHoras === 24 ? picoDia : uso.picoArquivos3h;
+  if (quantidade > cota.maximo * dias * janelasPorDia ||
+    picoDia > cota.maximo * janelasPorDia || picoJanela > cota.maximo) {
+    return 'excede';
+  }
+  if (cota.tipo === 'variavel') return 'variavel';
+  if (quantidade <= cota.maximo || picoJanela != null) return 'dentro';
+  return 'pico';
 }
 
 function comparar(tabela, dados) {
@@ -44,7 +61,7 @@ function comparar(tabela, dados) {
         itens[campo] = plano.texto ? 'dentro' : 'ausente';
         continue;
       }
-      itens[campo] = avaliarCota(plano[campo], uso[campo], uso[picos[campo]]);
+      itens[campo] = avaliarCota(plano[campo], campo, uso);
     }
     const estados = Object.values(itens);
     const status = estados.some(e => e === 'ausente' || e === 'excede') ? 'fora'

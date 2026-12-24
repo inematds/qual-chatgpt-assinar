@@ -25,6 +25,10 @@ test('um pico de 4 arquivos elimina Free e deixa Go para conferir', () => {
   const resultado = comparar(tabela, { ...base, arquivos: 12, picoArquivos: 4 });
   assert.equal(resultado.planos[0].itens.arquivos, 'excede');
   assert.equal(resultado.candidato.id, 'go');
+  const concentrado = comparar(tabela, { ...base, arquivos: 700, picoArquivos: 641 });
+  assert.equal(concentrado.candidato, undefined);
+  assert.equal(comparar(tabela, { ...base, arquivos: 100, picoArquivos3h: 81 }).candidato, undefined);
+  assert.equal(comparar(tabela, { ...base, arquivos: 100, picoArquivos3h: 80 }).candidato.id, 'go');
 });
 test('voz com pico de até 180 min cobre o teto do Go; Free segue com cota variável', () => {
   const resultado = comparar(tabela, { ...base, voz: 400, picoVoz: 180 });
@@ -54,4 +58,7 @@ test('rejeita sinais, decimais, vazios e pico maior que o total', () => {
   }
   assert.throws(() => comparar(tabela, { ...base, voz: 20, picoVoz: 30 }), /picoVoz/);
   assert.throws(() => comparar(tabela, { ...base, arquivos: 10, picoArquivos: 0 }), /picoArquivos/);
+  assert.throws(() => comparar(tabela, {
+    ...base, arquivos: 150, picoArquivos: 130, picoArquivos3h: 12
+  }), /picoArquivos3h/);
 });

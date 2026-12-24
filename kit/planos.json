@@ -11,10 +11,10 @@
   },
   "planos": [
     {"id":"free","nome":"Free","preco":0,"texto":true,"imagens":"variavel","voz":{"tipo":"variavel"},"agente":"ausente","arquivos":{"tipo":"teto","maximo":3,"janelaHoras":24}},
-    {"id":"go","nome":"Go","preco":8,"texto":true,"imagens":"variavel","voz":{"tipo":"teto","maximo":180,"janelaHoras":24},"agente":"ausente","arquivos":{"tipo":"variavel"}},
-    {"id":"plus","nome":"Plus","preco":20,"texto":true,"imagens":"variavel","voz":{"tipo":"variavel"},"agente":"variavel","arquivos":{"tipo":"variavel"}},
-    {"id":"pro100","nome":"Pro 100","preco":100,"texto":true,"imagens":"variavel","voz":{"tipo":"variavel"},"agente":"variavel","arquivos":{"tipo":"variavel"}},
-    {"id":"pro200","nome":"Pro 200","preco":200,"texto":true,"imagens":"variavel","voz":{"tipo":"variavel"},"agente":"variavel","arquivos":{"tipo":"variavel"}},
-    {"id":"pro500","nome":"Pro 500","preco":500,"texto":true,"imagens":"variavel","voz":{"tipo":"variavel"},"agente":"variavel","arquivos":{"tipo":"variavel"}}
+    {"id":"go","nome":"Go","preco":8,"texto":true,"imagens":"variavel","voz":{"tipo":"teto","maximo":180,"janelaHoras":24},"agente":"ausente","arquivos":{"tipo":"variavel","maximo":80,"janelaHoras":3}},
+    {"id":"plus","nome":"Plus","preco":20,"texto":true,"imagens":"variavel","voz":{"tipo":"variavel"},"agente":"variavel","arquivos":{"tipo":"variavel","maximo":80,"janelaHoras":3}},
+    {"id":"pro100","nome":"Pro 100","preco":100,"texto":true,"imagens":"variavel","voz":{"tipo":"variavel"},"agente":"variavel","arquivos":{"tipo":"variavel","maximo":80,"janelaHoras":3}},
+    {"id":"pro200","nome":"Pro 200","preco":200,"texto":true,"imagens":"variavel","voz":{"tipo":"variavel"},"agente":"variavel","arquivos":{"tipo":"variavel","maximo":80,"janelaHoras":3}},
+    {"id":"pro500","nome":"Pro 500","preco":500,"texto":true,"imagens":"variavel","voz":{"tipo":"variavel"},"agente":"variavel","arquivos":{"tipo":"variavel","maximo":80,"janelaHoras":3}}
   ]
 }
