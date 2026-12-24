@@ -19,6 +19,8 @@
     p { max-width:68ch; }
     small, .ajuda { display:block; color:var(--mut); font-size:.95rem; }
     form, article { border:1px solid var(--line); border-radius:14px; background:var(--card); padding:1rem; margin-block:1rem; }
+    fieldset { border:0; padding:0; margin:0; min-width:0; }
+    fieldset:disabled { opacity:.75; }
     .campos { display:grid; gap:1rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr)); }
     label { display:block; font-weight:650; }
     input { display:block; width:100%; max-width:10rem; margin:.35rem 0; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--ink); font:inherit; padding:.45rem; }
@@ -43,39 +45,41 @@
   <p id="data" class="ajuda"></p>
   <noscript><p>Ative o JavaScript do navegador para calcular.</p></noscript>
   <form id="uso">
-    <div class="campos">
-      <label>Mensagens de texto comuns
-        <input name="mensagens" type="number" value="0" min="0" step="1" required aria-describedby="ajuda-texto">
-        <small id="ajuda-texto">Conte as mensagens que você enviou no modo de resposta rápida, chamado Instant. Para raciocínio avançado, confira a cota na conta.</small>
-      </label>
-      <label>Imagens geradas
-        <input name="imagens" type="number" value="0" min="0" step="1" required>
-      </label>
-      <label>Minutos de conversa por voz
-        <input name="voz" type="number" value="0" min="0" step="1" required aria-describedby="ajuda-voz">
-        <small id="ajuda-voz">Áudio ao vivo no site ou celular.</small>
-      </label>
-      <label>Tarefas do agente Dots
-        <input name="agente" type="number" value="0" min="0" step="1" required aria-describedby="ajuda-agente">
-        <small id="ajuda-agente">Trabalho que o assistente acompanha entre conversas. A disponibilidade depende da conta e da região.</small>
-      </label>
-      <label>Arquivos enviados
-        <input name="arquivos" type="number" value="0" min="0" step="1" required>
-      </label>
-    </div>
-    <details>
-      <summary>Informar meus picos de uso (opcional)</summary>
-      <p>Conte o maior uso em uma janela de 24 horas. O total do mês pode esconder um dia particularmente cheio. Para arquivos, também pode informar o maior pico em 3 horas.</p>
+    <fieldset id="campos-uso" disabled>
       <div class="campos">
-        <label>Maior uso de voz em 24 h (minutos)<input name="picoVoz" type="number" min="0" step="1"></label>
-        <label>Maior número de arquivos em 24 h<input name="picoArquivos" type="number" min="0" step="1"></label>
-        <label>Maior número de arquivos em 3 h<input name="picoArquivos3h" type="number" min="0" step="1"></label>
+        <label>Mensagens de texto comuns
+          <input name="mensagens" type="number" value="0" min="0" step="1" required aria-describedby="ajuda-texto">
+          <small id="ajuda-texto">Conte as mensagens que você enviou no modo de resposta rápida, chamado Instant. Para raciocínio avançado, confira a cota na conta.</small>
+        </label>
+        <label>Imagens geradas
+          <input name="imagens" type="number" value="0" min="0" step="1" required>
+        </label>
+        <label>Minutos de conversa por voz
+          <input name="voz" type="number" value="0" min="0" step="1" required aria-describedby="ajuda-voz">
+          <small id="ajuda-voz">Áudio ao vivo no site ou celular.</small>
+        </label>
+        <label>Tarefas do agente Dots
+          <input name="agente" type="number" value="0" min="0" step="1" required aria-describedby="ajuda-agente">
+          <small id="ajuda-agente">Trabalho que o assistente acompanha entre conversas. A disponibilidade depende da conta e da região.</small>
+        </label>
+        <label>Arquivos enviados
+          <input name="arquivos" type="number" value="0" min="0" step="1" required>
+        </label>
       </div>
-    </details>
-    <div class="botoes">
-      <button type="submit">Comparar planos</button>
-      <button type="reset">Limpar</button>
-    </div>
+      <details>
+        <summary>Informar meus picos de uso (opcional)</summary>
+        <p>Conte o maior uso em uma janela de 24 horas. O total do mês pode esconder um dia particularmente cheio. Para arquivos, também pode informar o maior pico em 3 horas.</p>
+        <div class="campos">
+          <label>Maior uso de voz em 24 h (minutos)<input name="picoVoz" type="number" min="0" step="1"></label>
+          <label>Maior número de arquivos em 24 h<input name="picoArquivos" type="number" min="0" step="1"></label>
+          <label>Maior número de arquivos em 3 h<input name="picoArquivos3h" type="number" min="0" step="1"></label>
+        </div>
+      </details>
+      <div class="botoes">
+        <button type="submit">Comparar planos</button>
+        <button type="reset">Limpar</button>
+      </div>
+    </fieldset>
   </form>
   <p id="erro" role="alert"></p>
   <section id="resultado" aria-labelledby="titulo-resultado" hidden>

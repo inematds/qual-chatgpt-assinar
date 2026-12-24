@@ -86,3 +86,5 @@ formulario.addEventListener('reset', () => {
   erro.textContent = '';
   resultado.hidden = true;
 });
+
+document.getElementById('campos-uso').disabled = false;
