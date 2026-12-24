@@ -18,7 +18,9 @@ function lerUso(dados) {
     if (!Number.isSafeInteger(uso[campo]) || uso[campo] < 0) throw new Error(campo);
   }
   for (const [total, pico] of Object.entries(picos)) {
-    if (uso[pico] > uso[total] || (uso[total] > 0 && uso[pico] === 0)) throw new Error(pico);
+    if (uso[pico] != null && (uso[pico] > uso[total] || uso[pico] < Math.ceil(uso[total] / 30))) {
+      throw new Error(pico);
+    }
   }
   return uso;
 }
@@ -27,6 +29,7 @@ function avaliarCota(cota, quantidade, pico) {
   if (cota === 'ausente') return 'ausente';
   if (cota === 'variavel' || cota.tipo === 'variavel') return 'variavel';
   if (quantidade <= cota.maximo) return 'dentro';
+  if (Math.ceil(quantidade / 30) > cota.maximo) return 'excede';
   if (pico == null) return 'pico';
   return pico > cota.maximo ? 'excede' : 'dentro';
 }

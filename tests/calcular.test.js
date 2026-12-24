@@ -33,6 +33,7 @@ test('voz com pico de até 180 min cobre o teto do Go; Free segue com cota vari�
 });
 test('voz com pico superior a 180 min elimina Go', () => {
   assert.equal(comparar(tabela, { ...base, voz: 300, picoVoz: 181 }).planos[1].itens.voz, 'excede');
+  assert.equal(comparar(tabela, { ...base, voz: 5500 }).planos[1].itens.voz, 'excede');
 });
 test('Dots exige Plus ou superior e não promete uma franquia por tarefa', () => {
   const resultado = comparar(tabela, { ...base, agente: 2 });

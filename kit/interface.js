@@ -73,7 +73,7 @@ formulario.addEventListener('submit', evento => {
   } catch (falha) {
     resultado.hidden = true;
     const campo = formulario.elements.namedItem(falha.message);
-    erro.textContent = 'Use números inteiros válidos. Se informou um pico, ele precisa estar entre 1 e o total mensal da mesma atividade.';
+    erro.textContent = 'Use números inteiros válidos. Se informou um pico, ele precisa ser pelo menos a média diária arredondada para cima e não pode ultrapassar o total do mês.';
     if (campo) {
       const painel = campo.closest('details');
       if (painel) painel.open = true;
