@@ -1,4 +1,4 @@
-# Elegir un plan según tu uso
+# Construir Plano pelo Uso
 
 Vas a armar un comparador local de planes personales de ChatGPT. Usa los datos de tu mes, distingue los límites numéricos de los que dependen de la cuenta y ordena las opciones por precio.
 
@@ -62,7 +62,7 @@ tests/
 
    Al 23/12/2026, se espera que pasen los 12 casos. La lógica de [calcular.js](kit/calcular.js) descarta los planes que carecen de alguna función necesaria o cuyos límites quedan por debajo del uso indicado. El resultado incluye las cuotas que requieren confirmación. [interface.js](kit/interface.js) explica cada decisión.
 
-5. 🧠 Abre `kit/index.html` en el navegador. Con 120 mensajes comunes y el resto de los campos en cero, debería aparecer Free. Con 12 archivos en el mes y un pico de 4 en 24 horas, el resultado debería indicar que el uso supera el límite de Free y mostrar Go como el primer plan por verificar. Usa “Limpar” para volver a empezar.
+5. 🧠 Abre `kit/index.html` en el navegador. Con 120 mensajes comunes y el resto de los campos en cero, debería aparecer Free. Con 12 archivos en el mes y un pico de 4 en 24 horas, el resultado debería indicar que el uso supera el límite de Free y mostrar Go como el primer plan por verificar. Usa “Limpar” (Borrar) para volver a empezar.
 
 ## Mantenimiento
 

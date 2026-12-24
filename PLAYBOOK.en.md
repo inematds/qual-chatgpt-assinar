@@ -1,4 +1,4 @@
-# Build Plan by Usage
+# Build Plano pelo Uso
 
 You’ll build a local comparison tool for personal ChatGPT plans. It takes a month of your usage, distinguishes numerical caps from account-specific limits, and lists the options by price.
 
@@ -62,7 +62,7 @@ tests/
 
    As of 23/12/2026, all 12 test cases should pass. The logic in [calcular.js](kit/calcular.js) excludes plans that lack a required feature or whose caps your usage exceeds. The results still show limits that need confirmation. [interface.js](kit/interface.js) explains each decision.
 
-5. 🧠 Open `kit/index.html` in your browser. Enter 120 regular messages and leave everything else at zero. Expect Free. With 12 files in a month and a peak of 4 within 24 hours, expect to exceed the Free cap, with Go as the first plan to check. Use “Limpar” to start over.
+5. 🧠 Open `kit/index.html` in your browser. Enter 120 regular messages and leave everything else at zero. Expect Free. With 12 files in a month and a peak of 4 within 24 hours, expect to exceed the Free cap, with Go as the first plan to check. Use “Limpar” (Clear) to start over.
 
 ## Maintenance
 

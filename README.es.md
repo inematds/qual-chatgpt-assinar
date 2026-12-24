@@ -9,7 +9,7 @@
 Quieres saber si vale la pena seguir pagando por ChatGPT. Plano pelo Uso es una calculadora para quienes tienen una cuenta personal. Compara cuánto usas el texto, las imágenes, la voz, las tareas proactivas y los archivos en 30 días. El resultado te muestra el plan más económico según los límites publicados o te indica dónde consultar un límite de uso. Basta con abrirla en el navegador.
 
 - [Guía de uso](https://inematds.github.io/qual-chatgpt-assinar/guia/es/)
-- [Abre la calculadora](https://inematds.github.io/qual-chatgpt-assinar/kit/)
+- [Abre la calculadora (en portugués)](https://inematds.github.io/qual-chatgpt-assinar/kit/)
 - [Construir desde cero](PLAYBOOK.es.md)
 - 🎬 Video. Consulta la sección Videos de la guía.
 
@@ -43,7 +43,7 @@ Consulta del **23/12/2026**. Precios mensuales de referencia en EE. UU., en dól
 - OpenAI publica límites de 3 archivos por día en Free y de 180 minutos de voz en 24 horas en Go para el audio en la web y en dispositivos móviles. La cantidad de archivos que puedes subir puede reducirse en momentos de alta demanda. [Archivos](https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt) · [Voz](https://help.openai.com/en/articles/20001274-chatgpt-voice) Los planes pagos tienen un tope general de hasta 80 archivos cada 3 horas. Por debajo de ese tope, el volumen sigue sujeto al límite de tu cuenta.
 - OpenAI aplica límites de uso compartidos en las cuentas Plus que cumplen los requisitos y en Pro. El porcentaje de uso no corresponde a una cantidad fija de imágenes, mensajes avanzados, tareas o minutos. [Límites de uso compartidos](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)
 - Opciones gratuitas para escribir, hacer preguntas y resumir. Usa la misma tarea para compararlas. [Gemini](https://gemini.google/subscriptions/) · [Claude](https://claude.com/pricing)
-- Cobros en Brasil y otros mercados. [Facturación en varias monedas](https://help.openai.com/pt-br/articles/10421635-multicurrency-billing)
+- Cobros en Brasil y otros mercados. [Facturación en varias monedas](https://help.openai.com/es-419/articles/10421635-multi-currency-billing)
 
 ## Instalación técnica
 

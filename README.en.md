@@ -9,7 +9,7 @@
 You want to know whether it’s worth continuing to pay for ChatGPT. Plano pelo Uso is a calculator for people with a personal account. It compares how much you use text, images, voice, proactive tasks, and files over 30 days. The result shows the cheapest plan based on published limits or tells you where to check a quota. Just open it in your browser.
 
 - [User guide](https://inematds.github.io/qual-chatgpt-assinar/guia/en/)
-- [Open the calculator](https://inematds.github.io/qual-chatgpt-assinar/kit/)
+- [Open the calculator (in Portuguese)](https://inematds.github.io/qual-chatgpt-assinar/kit/)
 - [Build from scratch](PLAYBOOK.en.md)
 - 🎬 For the video, check the Videos section of the guide.
 
@@ -43,7 +43,7 @@ Sources checked on **23/12/2026**. Monthly reference prices are for the US, in U
 - OpenAI lists 3 files per day on Free and 180 minutes of voice in 24 hours on Go for audio on the web and mobile. The upload rate may drop during peak demand. [Files](https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt) · [Voice](https://help.openai.com/en/articles/20001274-chatgpt-voice) Paid plans have a general ceiling of up to 80 file uploads in 3 hours. Usage below that ceiling still depends on the quota for your account.
 - OpenAI uses shared usage limits for eligible Plus and Pro plans. The usage percentage does not correspond to a fixed number of images, advanced messages, tasks, or minutes. [Shared usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)
 - Free options for writing, asking questions, and summarizing. Use the same task to compare them. [Gemini](https://gemini.google/subscriptions/) · [Claude](https://claude.com/pricing)
-- Billing in Brazil and other markets. [Multicurrency billing](https://help.openai.com/pt-br/articles/10421635-multicurrency-billing)
+- Billing in Brazil and other markets. [Multicurrency billing](https://help.openai.com/en/articles/10421635-multi-currency-billing)
 
 ## Technical setup
 
