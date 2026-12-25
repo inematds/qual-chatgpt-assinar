@@ -17,6 +17,13 @@ Quieres saber si vale la pena seguir pagando por ChatGPT. Plano pelo Uso es una 
 
 > Lee este kit y ayúdame a estimar mi uso de texto común, imágenes, voz, Dots y archivos en 30 días. Indica por separado el máximo uso de voz y el máximo de archivos en un período de 24 horas. Dime qué valores ingresar en la calculadora y qué límites consultar en mi cuenta. Pídeme solo las cantidades de uso.
 
+## Cuánto cuesta
+
+La guía y la calculadora son gratuitas, sin cobro por uso. Solo pagas si decides suscribirte: al 23/12/2026, en EE. UU., los planes iban de US$ 0 (Free) a US$ 500 al mes. Consulta el precio de tu región en el sitio oficial.
+
+- **🧠 IA:** Opcional: pegas la solicitud lista en tu IA y ella te ayuda a estimar tu uso de 30 días. La conversación cuenta para el límite de tu plan.
+- **⚙️ Programa, sin IA:** La calculadora funciona en tu navegador. Compara planes y precios sin usar IA y sin enviar lo que escribes.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a decidir si vale la pena pagar por ChatGPT según tu uso.

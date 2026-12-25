@@ -17,6 +17,13 @@ You want to know whether it’s worth continuing to pay for ChatGPT. Plano pelo 
 
 > Read this kit and help me estimate my use of standard text, images, voice, Dots, and files over 30 days. List my peak 24-hour voice and file usage separately. Tell me which values to enter in the calculator and which quotas to check in my account. Ask only for usage counts.
 
+## How much it costs
+
+The guide and the calculator are free, with no usage charges. You only pay if you decide to subscribe: as of 12/23/2026, in the US, plans ranged from $0 (Free) to $500 per month. Check the price for your region on the official website.
+
+- **🧠 AI:** Optional: you paste the ready-made prompt into your AI and it helps you estimate your usage over 30 days. The conversation counts toward your plan's limit.
+- **⚙️ Software, no AI:** The calculator runs in your browser. It compares plans and prices without using AI and without sending anything you type.
+
 ## What’s in the kit
 
 This kit helps you decide whether paying for ChatGPT is worth it based on your usage.
