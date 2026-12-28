@@ -12,6 +12,7 @@ You want to know whether it’s worth continuing to pay for ChatGPT. Plano pelo 
 - [Open the calculator (in Portuguese)](https://inematds.github.io/qual-chatgpt-assinar/kit/)
 - [Build from scratch](PLAYBOOK.en.md)
 - 🎬 For the video, check the Videos section of the guide.
+- 🎬 Video: [Do your studies call for a paid ChatGPT plan?](https://www.youtube.com/watch?v=Ne3IJXKWtiI) (Short, 48 s, in Portuguese)
 
 ## Ask your AI
 
