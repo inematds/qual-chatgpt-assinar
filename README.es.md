@@ -12,6 +12,7 @@ Quieres saber si vale la pena seguir pagando por ChatGPT. Plano pelo Uso es una 
 - [Abre la calculadora (en portugués)](https://inematds.github.io/qual-chatgpt-assinar/kit/)
 - [Construir desde cero](PLAYBOOK.es.md)
 - 🎬 Video. Consulta la sección Videos de la guía.
+- 🎬 Video: [Tu uso decide tu plan de ChatGPT](https://www.youtube.com/watch?v=pXykchkKZpA) (explicativo, 2 min 42 s, en portugués)
 - 🎬 Video: [¿Tus estudios necesitan un plan de pago de ChatGPT?](https://www.youtube.com/watch?v=Ne3IJXKWtiI) (Short, 48 s, en portugués)
 
 ## Pídele a tu IA

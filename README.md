@@ -12,6 +12,7 @@ Você quer saber se vale continuar pagando pelo ChatGPT. Plano pelo Uso é uma c
 - [Abra a calculadora](https://inematds.github.io/qual-chatgpt-assinar/kit/)
 - [Construir do zero](PLAYBOOK.md)
 - 🎬 Vídeo: acompanhe a seção Vídeos do guia.
+- 🎬 Vídeo: [Seu uso decide o plano do ChatGPT](https://www.youtube.com/watch?v=pXykchkKZpA) (explicativo, 2 min 42 s)
 - 🎬 Vídeo: [Seu estudo pede um plano pago do ChatGPT?](https://www.youtube.com/watch?v=Ne3IJXKWtiI) (Short, 48 s)
 
 ## Peça para a sua IA
